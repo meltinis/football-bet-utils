@@ -1,0 +1,145 @@
+play_date,home_team,away_team,stadium,match_type,home_team_photo,home_team_flag,home_team_link,home_team_group,home_team_group_order,home_team_is_real,away_team_photo,away_team_flag,away_team_link,away_team_group,away_team_group_order,away_team_is_real,stadium_photo
+16/09/2025 16:45,PSV,Union SG,PSV Stadion,League Phase,psv.jpg,NL,,A,1,1,unionsg.jpg,BE,,A,2,1,psvstadion.jpg
+16/09/2025 16:45,Athletic Club,Arsenal,Estadio de San Mamés,League Phase,athleticclub.jpg,ES,,A,3,1,arsenal.jpg,GB,,A,4,1,estadiodesanmames.jpg
+16/09/2025 19:00,Real Madrid,Marseille,Estadio Santiago Bernabéu,League Phase,realmadrid.jpg,ES,,A,5,1,marseille.jpg,FR,,A,6,1,estadiosantiagobernabeu.jpg
+16/09/2025 19:00,Benfica,Qarabag,Estádio do SL Benfica,League Phase,benfica.jpg,PT,,A,7,1,qarabag.jpg,AZ,,A,8,1,estádiodoslbenfica.jpg
+16/09/2025 19:00,Juventus,B. Dortmund,Juventus Stadium,League Phase,juventus.jpg,IT,,A,9,1,bdortmund.jpg,DE,,A,10,1,juventusstadium.jpg
+16/09/2025 19:00,Tottenham,Villarreal,Tottenham Hotspur Stadium,League Phase,tottenham.jpg,GB,,A,11,1,villarreal.jpg,ES,,A,12,1,tottenhamhotspurstadium.jpg
+17/09/2025 16:45,Olympiacos,Pafos,Stadio Georgios Karaiskakis,League Phase,olympiacos.jpg,GR,,A,13,1,pafos.jpg,CY,,A,14,1,stadiogeorgioskaraiskakis.jpg
+17/09/2025 16:45,Slavia Praha,Bodø/Glimt,Eden Arena,League Phase,slaviapraha.jpg,CZ,,A,15,1,bodo/glimt.jpg,NO,,A,16,1,edenarena.jpg
+17/09/2025 19:00,Paris,Atalanta,Parc des Princes,League Phase,paris.jpg,FR,,A,17,1,atalanta.jpg,IT,,A,18,1,parcdesprinces.jpg
+17/09/2025 19:00,Bayern München,Chelsea,Fußball Arena München,League Phase,bayernmunchen.jpg,DE,,A,19,1,chelsea.jpg,GB,,A,20,1,fußballarenamunchen.jpg
+17/09/2025 19:00,Liverpool,Atleti,Anfield,League Phase,liverpool.jpg,GB,,A,21,1,atleti.jpg,ES,,A,22,1,anfield.jpg
+17/09/2025 19:00,Ajax,Inter,Johan Cruijff ArenA,League Phase,ajax.jpg,NL,,A,23,1,inter.jpg,IT,,A,24,1,johancruijffarena.jpg
+18/09/2025 16:45,Club Brugge,Monaco,Jan Breydelstadion,League Phase,clubbrugge.jpg,BE,,A,25,1,monaco.jpg,FR,,A,26,1,janbreydelstadion.jpg
+18/09/2025 16:45,Copenhagen,Leverkusen,Parken,League Phase,copenhagen.jpg,DK,,A,27,1,leverkusen.jpg,DE,,A,28,1,parken.jpg
+18/09/2025 19:00,Man City,Napoli,City of Manchester Stadium,League Phase,mancity.jpg,GB,,A,29,1,napoli.jpg,IT,,A,30,1,cityofmanchesterstadium.jpg
+18/09/2025 19:00,Frankfurt,Galatasaray,Frankfurt Stadion,League Phase,frankfurt.jpg,DE,,A,31,1,galatasaray.jpg,TR,,A,32,1,frankfurtstadion.jpg
+18/09/2025 19:00,Sporting CP,Kairat Almaty,Estádio José Alvalade,League Phase,sportingcp.jpg,PT,,A,33,1,kairatalmaty.jpg,KZ,,A,34,1,estádiojosealvalade.jpg
+18/09/2025 19:00,Newcastle,Barcelona,St James' Park,League Phase,newcastle.jpg,GB,,A,35,1,barcelona.jpg,ES,,A,36,1,stjames'park.jpg
+30/09/2025 16:45,Atalanta,Club Brugge,Stadio di Bergamo,League Phase,atalanta.jpg,IT,,A,37,1,clubbrugge.jpg,BE,,A,38,1,stadiodibergamo.jpg
+30/09/2025 16:45,Kairat Almaty,Real Madrid,Almaty Ortalyk Stadion,League Phase,kairatalmaty.jpg,KZ,,A,39,1,realmadrid.jpg,ES,,A,40,1,almatyortalykstadion.jpg
+30/09/2025 19:00,Inter,Slavia Praha,Stadio San Siro,League Phase,inter.jpg,IT,,A,41,1,slaviapraha.jpg,CZ,,A,42,1,stadiosansiro.jpg
+30/09/2025 19:00,Chelsea,Benfica,Stamford Bridge,League Phase,chelsea.jpg,GB,,A,43,1,benfica.jpg,PT,,A,44,1,stamfordbridge.jpg
+30/09/2025 19:00,Atleti,Frankfurt,Estadio Metropolitano,League Phase,atleti.jpg,ES,,A,45,1,frankfurt.jpg,DE,,A,46,1,estadiometropolitano.jpg
+30/09/2025 19:00,Bodø/Glimt,Tottenham,Aspmyra,League Phase,bodo/glimt.jpg,NO,,A,47,1,tottenham.jpg,GB,,A,48,1,aspmyra.jpg
+30/09/2025 19:00,Marseille,Ajax,Stade de Marseille,League Phase,marseille.jpg,FR,,A,49,1,ajax.jpg,NL,,A,50,1,stadedemarseille.jpg
+30/09/2025 19:00,Galatasaray,Liverpool,Ali Sami Yen Spor Kompleksi,League Phase,galatasaray.jpg,TR,,A,51,1,liverpool.jpg,GB,,A,52,1,alisamiyensporkompleksi.jpg
+30/09/2025 19:00,Pafos,Bayern München,Limassol Stadium,League Phase,pafos.jpg,CY,,A,53,1,bayernmunchen.jpg,DE,,A,54,1,limassolstadium.jpg
+01/10/2025 16:45,Union SG,Newcastle,RSC Anderlecht Stadium,League Phase,unionsg.jpg,BE,,A,55,1,newcastle.jpg,GB,,A,56,1,rscanderlechtstadium.jpg
+01/10/2025 16:45,Qarabag,Copenhagen,Tofiq Bahramov Republican Stadium,League Phase,qarabag.jpg,AZ,,A,57,1,copenhagen.jpg,DK,,A,58,1,tofiqbahramovrepublicanstadium.jpg
+01/10/2025 19:00,Arsenal,Olympiacos,Arsenal Stadium,League Phase,arsenal.jpg,GB,,A,59,1,olympiacos.jpg,GR,,A,60,1,arsenalstadium.jpg
+01/10/2025 19:00,Leverkusen,PSV,BayArena,League Phase,leverkusen.jpg,DE,,A,61,1,psv.jpg,NL,,A,62,1,bayarena.jpg
+01/10/2025 19:00,Villarreal,Juventus,Estadio de la Cerámica,League Phase,villarreal.jpg,ES,,A,63,1,juventus.jpg,IT,,A,64,1,estadiodelacerámica.jpg
+01/10/2025 19:00,Napoli,Sporting CP,Stadio Diego Armando Maradona,League Phase,napoli.jpg,IT,,A,65,1,sportingcp.jpg,PT,,A,66,1,stadiodiegoarmandomaradona.jpg
+01/10/2025 19:00,Monaco,Man City,Stade Louis II,League Phase,monaco.jpg,FR,,A,67,1,mancity.jpg,GB,,A,68,1,stadelouisii.jpg
+01/10/2025 19:00,B. Dortmund,Athletic Club,BVB Stadion Dortmund,League Phase,bdortmund.jpg,DE,,A,69,1,athleticclub.jpg,ES,,A,70,1,bvbstadiondortmund.jpg
+01/10/2025 19:00,Barcelona,Paris,TBA,League Phase,barcelona.jpg,ES,,A,71,1,paris.jpg,FR,,A,72,1,tba.jpg
+21/10/2025 16:45,Barcelona,Olympiacos,TBA,League Phase,barcelona.jpg,ES,,A,73,1,olympiacos.jpg,GR,,A,74,1,tba.jpg
+21/10/2025 16:45,Kairat Almaty,Pafos,Almaty Ortalyk Stadion,League Phase,kairatalmaty.jpg,KZ,,A,75,1,pafos.jpg,CY,,A,76,1,almatyortalykstadion.jpg
+21/10/2025 19:00,Arsenal,Atleti,Arsenal Stadium,League Phase,arsenal.jpg,GB,,A,77,1,atleti.jpg,ES,,A,78,1,arsenalstadium.jpg
+21/10/2025 19:00,Leverkusen,Paris,BayArena,League Phase,leverkusen.jpg,DE,,A,79,1,paris.jpg,FR,,A,80,1,bayarena.jpg
+21/10/2025 19:00,Villarreal,Man City,Estadio de la Cerámica,League Phase,villarreal.jpg,ES,,A,81,1,mancity.jpg,GB,,A,82,1,estadiodelacerámica.jpg
+21/10/2025 19:00,PSV,Napoli,PSV Stadion,League Phase,psv.jpg,NL,,A,83,1,napoli.jpg,IT,,A,84,1,psvstadion.jpg
+21/10/2025 19:00,Copenhagen,B. Dortmund,Parken,League Phase,copenhagen.jpg,DK,,A,85,1,bdortmund.jpg,DE,,A,86,1,parken.jpg
+21/10/2025 19:00,Union SG,Inter,RSC Anderlecht Stadium,League Phase,unionsg.jpg,BE,,A,87,1,inter.jpg,IT,,A,88,1,rscanderlechtstadium.jpg
+21/10/2025 19:00,Newcastle,Benfica,St James' Park,League Phase,newcastle.jpg,GB,,A,89,1,benfica.jpg,PT,,A,90,1,stjames'park.jpg
+22/10/2025 16:45,Galatasaray,Bodø/Glimt,Ali Sami Yen Spor Kompleksi,League Phase,galatasaray.jpg,TR,,A,91,1,bodo/glimt.jpg,NO,,A,92,1,alisamiyensporkompleksi.jpg
+22/10/2025 16:45,Athletic Club,Qarabag,Estadio de San Mamés,League Phase,athleticclub.jpg,ES,,A,93,1,qarabag.jpg,AZ,,A,94,1,estadiodesanmames.jpg
+22/10/2025 19:00,Chelsea,Ajax,Stamford Bridge,League Phase,chelsea.jpg,GB,,A,95,1,ajax.jpg,NL,,A,96,1,stamfordbridge.jpg
+22/10/2025 19:00,Atalanta,Slavia Praha,Stadio di Bergamo,League Phase,atalanta.jpg,IT,,A,97,1,slaviapraha.jpg,CZ,,A,98,1,stadiodibergamo.jpg
+22/10/2025 19:00,Frankfurt,Liverpool,Frankfurt Stadion,League Phase,frankfurt.jpg,DE,,A,99,1,liverpool.jpg,GB,,A,100,1,frankfurtstadion.jpg
+22/10/2025 19:00,Sporting CP,Marseille,Estádio José Alvalade,League Phase,sportingcp.jpg,PT,,A,101,1,marseille.jpg,FR,,A,102,1,estádiojosealvalade.jpg
+22/10/2025 19:00,Monaco,Tottenham,Stade Louis II,League Phase,monaco.jpg,FR,,A,103,1,tottenham.jpg,GB,,A,104,1,stadelouisii.jpg
+22/10/2025 19:00,Real Madrid,Juventus,Estadio Santiago Bernabéu,League Phase,realmadrid.jpg,ES,,A,105,1,juventus.jpg,IT,,A,106,1,estadiosantiagobernabeu.jpg
+22/10/2025 19:00,Bayern München,Club Brugge,Fußball Arena München,League Phase,bayernmunchen.jpg,DE,,A,107,1,clubbrugge.jpg,BE,,A,108,1,fußballarenamunchen.jpg
+04/11/2025 17:45,Napoli,Frankfurt,Stadio Diego Armando Maradona,League Phase,napoli.jpg,IT,,A,109,1,frankfurt.jpg,DE,,A,110,1,stadiodiegoarmandomaradona.jpg
+04/11/2025 17:45,Slavia Praha,Arsenal,Eden Arena,League Phase,slaviapraha.jpg,CZ,,A,111,1,arsenal.jpg,GB,,A,112,1,edenarena.jpg
+04/11/2025 20:00,Paris,Bayern München,Parc des Princes,League Phase,paris.jpg,FR,,A,113,1,bayernmunchen.jpg,DE,,A,114,1,parcdesprinces.jpg
+04/11/2025 20:00,Liverpool,Real Madrid,Anfield,League Phase,liverpool.jpg,GB,,A,115,1,realmadrid.jpg,ES,,A,116,1,anfield.jpg
+04/11/2025 20:00,Atleti,Union SG,Estadio Metropolitano,League Phase,atleti.jpg,ES,,A,117,1,unionsg.jpg,BE,,A,118,1,estadiometropolitano.jpg
+04/11/2025 20:00,Juventus,Sporting CP,Juventus Stadium,League Phase,juventus.jpg,IT,,A,119,1,sportingcp.jpg,PT,,A,120,1,juventusstadium.jpg
+04/11/2025 20:00,Tottenham,Copenhagen,Tottenham Hotspur Stadium,League Phase,tottenham.jpg,GB,,A,121,1,copenhagen.jpg,DK,,A,122,1,tottenhamhotspurstadium.jpg
+04/11/2025 20:00,Olympiacos,PSV,Stadio Georgios Karaiskakis,League Phase,olympiacos.jpg,GR,,A,123,1,psv.jpg,NL,,A,124,1,stadiogeorgioskaraiskakis.jpg
+04/11/2025 20:00,Bodø/Glimt,Monaco,Aspmyra,League Phase,bodo/glimt.jpg,NO,,A,125,1,monaco.jpg,FR,,A,126,1,aspmyra.jpg
+05/11/2025 17:45,Qarabag,Chelsea,Tofiq Bahramov Republican Stadium,League Phase,qarabag.jpg,AZ,,A,127,1,chelsea.jpg,GB,,A,128,1,tofiqbahramovrepublicanstadium.jpg
+05/11/2025 17:45,Pafos,Villarreal,Limassol Stadium,League Phase,pafos.jpg,CY,,A,129,1,villarreal.jpg,ES,,A,130,1,limassolstadium.jpg
+05/11/2025 20:00,Man City,B. Dortmund,City of Manchester Stadium,League Phase,mancity.jpg,GB,,A,131,1,bdortmund.jpg,DE,,A,132,1,cityofmanchesterstadium.jpg
+05/11/2025 20:00,Inter,Kairat Almaty,Stadio San Siro,League Phase,inter.jpg,IT,,A,133,1,kairatalmaty.jpg,KZ,,A,134,1,stadiosansiro.jpg
+05/11/2025 20:00,Benfica,Leverkusen,Estádio do SL Benfica,League Phase,benfica.jpg,PT,,A,135,1,leverkusen.jpg,DE,,A,136,1,estádiodoslbenfica.jpg
+05/11/2025 20:00,Club Brugge,Barcelona,Jan Breydelstadion,League Phase,clubbrugge.jpg,BE,,A,137,1,barcelona.jpg,ES,,A,138,1,janbreydelstadion.jpg
+05/11/2025 20:00,Ajax,Galatasaray,Johan Cruijff ArenA,League Phase,ajax.jpg,NL,,A,139,1,galatasaray.jpg,TR,,A,140,1,johancruijffarena.jpg
+05/11/2025 20:00,Marseille,Atalanta,Stade de Marseille,League Phase,marseille.jpg,FR,,A,141,1,atalanta.jpg,IT,,A,142,1,stadedemarseille.jpg
+05/11/2025 20:00,Newcastle,Athletic Club,St James' Park,League Phase,newcastle.jpg,GB,,A,143,1,athleticclub.jpg,ES,,A,144,1,stjames'park.jpg
+25/11/2025 17:45,Ajax,Benfica,Johan Cruijff ArenA,League Phase,ajax.jpg,NL,,A,145,1,benfica.jpg,PT,,A,146,1,johancruijffarena.jpg
+25/11/2025 17:45,Galatasaray,Union SG,Ali Sami Yen Spor Kompleksi,League Phase,galatasaray.jpg,TR,,A,147,1,unionsg.jpg,BE,,A,148,1,alisamiyensporkompleksi.jpg
+25/11/2025 20:00,Man City,Leverkusen,City of Manchester Stadium,League Phase,mancity.jpg,GB,,A,149,1,leverkusen.jpg,DE,,A,150,1,cityofmanchesterstadium.jpg
+25/11/2025 20:00,Chelsea,Barcelona,Stamford Bridge,League Phase,chelsea.jpg,GB,,A,151,1,barcelona.jpg,ES,,A,152,1,stamfordbridge.jpg
+25/11/2025 20:00,B. Dortmund,Villarreal,BVB Stadion Dortmund,League Phase,bdortmund.jpg,DE,,A,153,1,villarreal.jpg,ES,,A,154,1,bvbstadiondortmund.jpg
+25/11/2025 20:00,Napoli,Qarabag,Stadio Diego Armando Maradona,League Phase,napoli.jpg,IT,,A,155,1,qarabag.jpg,AZ,,A,156,1,stadiodiegoarmandomaradona.jpg
+25/11/2025 20:00,Slavia Praha,Athletic Club,Eden Arena,League Phase,slaviapraha.jpg,CZ,,A,157,1,athleticclub.jpg,ES,,A,158,1,edenarena.jpg
+25/11/2025 20:00,Bodø/Glimt,Juventus,Aspmyra,League Phase,bodo/glimt.jpg,NO,,A,159,1,juventus.jpg,IT,,A,160,1,aspmyra.jpg
+25/11/2025 20:00,Marseille,Newcastle,Stade de Marseille,League Phase,marseille.jpg,FR,,A,161,1,newcastle.jpg,GB,,A,162,1,stadedemarseille.jpg
+26/11/2025 17:45,Copenhagen,Kairat Almaty,Parken,League Phase,copenhagen.jpg,DK,,A,163,1,kairatalmaty.jpg,KZ,,A,164,1,parken.jpg
+26/11/2025 17:45,Pafos,Monaco,Limassol Stadium,League Phase,pafos.jpg,CY,,A,165,1,monaco.jpg,FR,,A,166,1,limassolstadium.jpg
+26/11/2025 20:00,Paris,Tottenham,Parc des Princes,League Phase,paris.jpg,FR,,A,167,1,tottenham.jpg,GB,,A,168,1,parcdesprinces.jpg
+26/11/2025 20:00,Liverpool,PSV,Anfield,League Phase,liverpool.jpg,GB,,A,169,1,psv.jpg,NL,,A,170,1,anfield.jpg
+26/11/2025 20:00,Arsenal,Bayern München,Arsenal Stadium,League Phase,arsenal.jpg,GB,,A,171,1,bayernmunchen.jpg,DE,,A,172,1,arsenalstadium.jpg
+26/11/2025 20:00,Atleti,Inter,Estadio Metropolitano,League Phase,atleti.jpg,ES,,A,173,1,inter.jpg,IT,,A,174,1,estadiometropolitano.jpg
+26/11/2025 20:00,Frankfurt,Atalanta,Frankfurt Stadion,League Phase,frankfurt.jpg,DE,,A,175,1,atalanta.jpg,IT,,A,176,1,frankfurtstadion.jpg
+26/11/2025 20:00,Sporting CP,Club Brugge,Estádio José Alvalade,League Phase,sportingcp.jpg,PT,,A,177,1,clubbrugge.jpg,BE,,A,178,1,estádiojosealvalade.jpg
+26/11/2025 20:00,Olympiacos,Real Madrid,Stadio Georgios Karaiskakis,League Phase,olympiacos.jpg,GR,,A,179,1,realmadrid.jpg,ES,,A,180,1,stadiogeorgioskaraiskakis.jpg
+09/12/2025 15:30,Kairat Almaty,Olympiacos,Almaty Ortalyk Stadion,League Phase,kairatalmaty.jpg,KZ,,A,181,1,olympiacos.jpg,GR,,A,182,1,almatyortalykstadion.jpg
+09/12/2025 17:45,Bayern München,Sporting CP,Fußball Arena München,League Phase,bayernmunchen.jpg,DE,,A,183,1,sportingcp.jpg,PT,,A,184,1,fußballarenamunchen.jpg
+09/12/2025 20:00,Inter,Liverpool,Stadio San Siro,League Phase,inter.jpg,IT,,A,185,1,liverpool.jpg,GB,,A,186,1,stadiosansiro.jpg
+09/12/2025 20:00,Barcelona,Frankfurt,TBA,League Phase,barcelona.jpg,ES,,A,187,1,frankfurt.jpg,DE,,A,188,1,tba.jpg
+09/12/2025 20:00,Atalanta,Chelsea,Stadio di Bergamo,League Phase,atalanta.jpg,IT,,A,189,1,chelsea.jpg,GB,,A,190,1,stadiodibergamo.jpg
+09/12/2025 20:00,Tottenham,Slavia Praha,Tottenham Hotspur Stadium,League Phase,tottenham.jpg,GB,,A,191,1,slaviapraha.jpg,CZ,,A,192,1,tottenhamhotspurstadium.jpg
+09/12/2025 20:00,PSV,Atleti,PSV Stadion,League Phase,psv.jpg,NL,,A,193,1,atleti.jpg,ES,,A,194,1,psvstadion.jpg
+09/12/2025 20:00,Monaco,Galatasaray,Stade Louis II,League Phase,monaco.jpg,FR,,A,195,1,galatasaray.jpg,TR,,A,196,1,stadelouisii.jpg
+09/12/2025 20:00,Union SG,Marseille,RSC Anderlecht Stadium,League Phase,unionsg.jpg,BE,,A,197,1,marseille.jpg,FR,,A,198,1,rscanderlechtstadium.jpg
+10/12/2025 17:45,Villarreal,Copenhagen,Estadio de la Cerámica,League Phase,villarreal.jpg,ES,,A,199,1,copenhagen.jpg,DK,,A,200,1,estadiodelacerámica.jpg
+10/12/2025 17:45,Qarabag,Ajax,Tofiq Bahramov Republican Stadium,League Phase,qarabag.jpg,AZ,,A,201,1,ajax.jpg,NL,,A,202,1,tofiqbahramovrepublicanstadium.jpg
+10/12/2025 20:00,B. Dortmund,Bodø/Glimt,BVB Stadion Dortmund,League Phase,bdortmund.jpg,DE,,A,203,1,bodo/glimt.jpg,NO,,A,204,1,bvbstadiondortmund.jpg
+10/12/2025 20:00,Leverkusen,Newcastle,BayArena,League Phase,leverkusen.jpg,DE,,A,205,1,newcastle.jpg,GB,,A,206,1,bayarena.jpg
+10/12/2025 20:00,Benfica,Napoli,Estádio do SL Benfica,League Phase,benfica.jpg,PT,,A,207,1,napoli.jpg,IT,,A,208,1,estádiodoslbenfica.jpg
+10/12/2025 20:00,Juventus,Pafos,Juventus Stadium,League Phase,juventus.jpg,IT,,A,209,1,pafos.jpg,CY,,A,210,1,juventusstadium.jpg
+10/12/2025 20:00,Club Brugge,Arsenal,Jan Breydelstadion,League Phase,clubbrugge.jpg,BE,,A,211,1,arsenal.jpg,GB,,A,212,1,janbreydelstadion.jpg
+10/12/2025 20:00,Athletic Club,Paris,Estadio de San Mamés,League Phase,athleticclub.jpg,ES,,A,213,1,paris.jpg,FR,,A,214,1,estadiodesanmames.jpg
+10/12/2025 20:00,Real Madrid,Man City,Estadio Santiago Bernabéu,League Phase,realmadrid.jpg,ES,,A,215,1,mancity.jpg,GB,,A,216,1,estadiosantiagobernabeu.jpg
+20/01/2026 15:30,Kairat Almaty,Club Brugge,Almaty Ortalyk Stadion,Knockout Play-off,kairatalmaty.jpg,KZ,,A,217,1,clubbrugge.jpg,BE,,A,218,1,almatyortalykstadion.jpg
+20/01/2026 17:45,Bodø/Glimt,Man City,Aspmyra,Knockout Play-off,bodo/glimt.jpg,NO,,A,219,1,mancity.jpg,GB,,A,220,1,aspmyra.jpg
+20/01/2026 20:00,Real Madrid,Monaco,Estadio Santiago Bernabéu,Knockout Play-off,realmadrid.jpg,ES,,A,221,1,monaco.jpg,FR,,A,222,1,estadiosantiagobernabeu.jpg
+20/01/2026 20:00,Inter,Arsenal,Stadio San Siro,Knockout Play-off,inter.jpg,IT,,A,223,1,arsenal.jpg,GB,,A,224,1,stadiosansiro.jpg
+20/01/2026 20:00,Villarreal,Ajax,Estadio de la Cerámica,Knockout Play-off,villarreal.jpg,ES,,A,225,1,ajax.jpg,NL,,A,226,1,estadiodelacerámica.jpg
+20/01/2026 20:00,Tottenham,B. Dortmund,Tottenham Hotspur Stadium,Knockout Play-off,tottenham.jpg,GB,,A,227,1,bdortmund.jpg,DE,,A,228,1,tottenhamhotspurstadium.jpg
+20/01/2026 20:00,Sporting CP,Paris,Estádio José Alvalade,Knockout Play-off,sportingcp.jpg,PT,,A,229,1,paris.jpg,FR,,A,230,1,estádiojosealvalade.jpg
+20/01/2026 20:00,Olympiacos,Leverkusen,Stadio Georgios Karaiskakis,Knockout Play-off,olympiacos.jpg,GR,,A,231,1,leverkusen.jpg,DE,,A,232,1,stadiogeorgioskaraiskakis.jpg
+20/01/2026 20:00,Copenhagen,Napoli,Parken,Knockout Play-off,copenhagen.jpg,DK,,A,233,1,napoli.jpg,IT,,A,234,1,parken.jpg
+21/01/2026 17:45,Galatasaray,Atleti,Ali Sami Yen Spor Kompleksi,Knockout Play-off,galatasaray.jpg,TR,,A,235,1,atleti.jpg,ES,,A,236,1,alisamiyensporkompleksi.jpg
+21/01/2026 17:45,Qarabag,Frankfurt,Tofiq Bahramov Republican Stadium,Knockout Play-off,qarabag.jpg,AZ,,A,237,1,frankfurt.jpg,DE,,A,238,1,tofiqbahramovrepublicanstadium.jpg
+21/01/2026 20:00,Chelsea,Pafos,Stamford Bridge,Knockout Play-off,chelsea.jpg,GB,,A,239,1,pafos.jpg,CY,,A,240,1,stamfordbridge.jpg
+21/01/2026 20:00,Atalanta,Athletic Club,Stadio di Bergamo,Knockout Play-off,atalanta.jpg,IT,,A,241,1,athleticclub.jpg,ES,,A,242,1,stadiodibergamo.jpg
+21/01/2026 20:00,Juventus,Benfica,Juventus Stadium,Knockout Play-off,juventus.jpg,IT,,A,243,1,benfica.jpg,PT,,A,244,1,juventusstadium.jpg
+21/01/2026 20:00,Slavia Praha,Barcelona,Eden Arena,Knockout Play-off,slaviapraha.jpg,CZ,,A,245,1,barcelona.jpg,ES,,A,246,1,edenarena.jpg
+21/01/2026 20:00,Marseille,Liverpool,Stade de Marseille,Knockout Play-off,marseille.jpg,FR,,A,247,1,liverpool.jpg,GB,,A,248,1,stadedemarseille.jpg
+21/01/2026 20:00,Newcastle,PSV,St James' Park,Knockout Play-off,newcastle.jpg,GB,,A,249,1,psv.jpg,NL,,A,250,1,stjames'park.jpg
+21/01/2026 20:00,Bayern München,Union SG,Fußball Arena München,Knockout Play-off,bayernmunchen.jpg,DE,,A,251,1,unionsg.jpg,BE,,A,252,1,fußballarenamunchen.jpg
+28/01/2026 20:00,Paris,Newcastle,Parc des Princes,Knockout Play-off,paris.jpg,FR,,A,253,1,newcastle.jpg,GB,,A,254,1,parcdesprinces.jpg
+28/01/2026 20:00,Man City,Galatasaray,City of Manchester Stadium,Knockout Play-off,mancity.jpg,GB,,A,255,1,galatasaray.jpg,TR,,A,256,1,cityofmanchesterstadium.jpg
+28/01/2026 20:00,Liverpool,Qarabag,Anfield,Knockout Play-off,liverpool.jpg,GB,,A,257,1,qarabag.jpg,AZ,,A,258,1,anfield.jpg
+28/01/2026 20:00,B. Dortmund,Inter,BVB Stadion Dortmund,Knockout Play-off,bdortmund.jpg,DE,,A,259,1,inter.jpg,IT,,A,260,1,bvbstadiondortmund.jpg
+28/01/2026 20:00,Barcelona,Copenhagen,TBA,Knockout Play-off,barcelona.jpg,ES,,A,261,1,copenhagen.jpg,DK,,A,262,1,tba.jpg
+28/01/2026 20:00,Arsenal,Kairat Almaty,Arsenal Stadium,Knockout Play-off,arsenal.jpg,GB,,A,263,1,kairatalmaty.jpg,KZ,,A,264,1,arsenalstadium.jpg
+28/01/2026 20:00,Leverkusen,Villarreal,BayArena,Knockout Play-off,leverkusen.jpg,DE,,A,265,1,villarreal.jpg,ES,,A,266,1,bayarena.jpg
+28/01/2026 20:00,Atleti,Bodø/Glimt,Estadio Metropolitano,Knockout Play-off,atleti.jpg,ES,,A,267,1,bodo/glimt.jpg,NO,,A,268,1,estadiometropolitano.jpg
+28/01/2026 20:00,Benfica,Real Madrid,Estádio do SL Benfica,Knockout Play-off,benfica.jpg,PT,,A,269,1,realmadrid.jpg,ES,,A,270,1,estádiodoslbenfica.jpg
+28/01/2026 20:00,Frankfurt,Tottenham,Frankfurt Stadion,Knockout Play-off,frankfurt.jpg,DE,,A,271,1,tottenham.jpg,GB,,A,272,1,frankfurtstadion.jpg
+28/01/2026 20:00,Club Brugge,Marseille,Jan Breydelstadion,Knockout Play-off,clubbrugge.jpg,BE,,A,273,1,marseille.jpg,FR,,A,274,1,janbreydelstadion.jpg
+28/01/2026 20:00,PSV,Bayern München,PSV Stadion,Knockout Play-off,psv.jpg,NL,,A,275,1,bayernmunchen.jpg,DE,,A,276,1,psvstadion.jpg
+28/01/2026 20:00,Ajax,Olympiacos,Johan Cruijff ArenA,Knockout Play-off,ajax.jpg,NL,,A,277,1,olympiacos.jpg,GR,,A,278,1,johancruijffarena.jpg
+28/01/2026 20:00,Napoli,Chelsea,Stadio Diego Armando Maradona,Knockout Play-off,napoli.jpg,IT,,A,279,1,chelsea.jpg,GB,,A,280,1,stadiodiegoarmandomaradona.jpg
+28/01/2026 20:00,Monaco,Juventus,Stade Louis II,Knockout Play-off,monaco.jpg,FR,,A,281,1,juventus.jpg,IT,,A,282,1,stadelouisii.jpg
+28/01/2026 20:00,Union SG,Atalanta,RSC Anderlecht Stadium,Knockout Play-off,unionsg.jpg,BE,,A,283,1,atalanta.jpg,IT,,A,284,1,rscanderlechtstadium.jpg
+28/01/2026 20:00,Athletic Club,Sporting CP,Estadio de San Mamés,Knockout Play-off,athleticclub.jpg,ES,,A,285,1,sportingcp.jpg,PT,,A,286,1,estadiodesanmames.jpg
+28/01/2026 20:00,Pafos,Slavia Praha,Limassol Stadium,Knockout Play-off,pafos.jpg,CY,,A,287,1,slaviapraha.jpg,CZ,,A,288,1,limassolstadium.jpg
